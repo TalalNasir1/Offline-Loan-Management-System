@@ -117,3 +117,44 @@ app.*.symbols
 !**/ios/**/default.perspectivev3
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
 !/dev/ci/**/Gemfile.lock
+
+
+# Local databases
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Backups
+backup/
+backups/
+*.bak
+
+# Confidential data
+user_data/
+borrower_data/
+customer_data/
+financial_data/
+
+# Secrets
+.env
+.env.*
+secrets.json
+config_private.json
+
+# Reports and imported data
+reports/
+*.pdf
+*.xlsx
+*.xls
+*.csv
+
+# Compiled and temporary files
+*.exe
+*.msi
+*.zip
+*.log
+*.tmp
+
+# Allow fictional Excel template
+!sample_data/Offline_Loan_Import_Template.xlsx
